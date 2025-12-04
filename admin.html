@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Book Management - Admin</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="header-with-nav">
+      <h1>Book Management Page</h1>
+      <a href="index.html">
+        <button class="secondary-btn">Go to Home Page</button>
+      </a>
+    </header>
+
+    <main>
+      <!-- Add Book Form -->
+      <section class="card-section">
+        <h2>Add Book</h2>
+        <form id="bookForm" class="book-form">
+          <div class="form-group">
+            <label for="title">Title</label>
+            <input id="title" type="text" required />
+          </div>
+
+          <div class="form-group">
+            <label for="author">Author</label>
+            <input id="author" type="text" required />
+          </div>
+
+          <div class="form-group">
+            <label for="category">Category</label>
+            <select id="category" required>
+              <option value="">Select category</option>
+              <option value="Fiction">Fiction</option>
+              <option value="Comedy">Comedy</option>
+              <option value="Technical">Technical</option>
+            </select>
+          </div>
+
+          <button type="submit" class="primary-btn">Add Book</button>
+        </form>
+      </section>
+
+      <!-- Sort Options -->
+      <section class="card-section">
+        <h2>Sort Option</h2>
+        <div class="btn-group">
+          <button id="sortAZ" class="secondary-btn">Sort by Title A → Z</button>
+          <button id="sortZA" class="secondary-btn">Sort by Title Z → A</button>
+        </div>
+      </section>
+
+      <!-- Filter Option -->
+      <section class="card-section">
+        <h2>Filter Option</h2>
+        <div class="form-group inline">
+          <label for="filterCategory">Filter by Category</label>
+          <select id="filterCategory">
+            <option value="All">All</option>
+            <option value="Fiction">Fiction</option>
+            <option value="Comedy">Comedy</option>
+            <option value="Technical">Technical</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- Books Display Section -->
+      <section class="card-section">
+        <h2>Books Display Section</h2>
+        <div id="booksContainer" class="books-grid">
+          <!-- Cards will be rendered here by JS -->
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

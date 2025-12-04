@@ -1,0 +1,153 @@
+/* General Layout */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+.page-wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header {
+  margin-bottom: 20px;
+}
+
+header h1 {
+  margin: 0;
+}
+
+/* Centered content for home page */
+.center-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+}
+
+/* Buttons */
+.primary-btn,
+.secondary-btn {
+  padding: 10px 18px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.primary-btn {
+  background-color: #007bff;
+  color: white;
+}
+
+.secondary-btn {
+  background-color: white;
+  color: #333;
+}
+
+/* Sections / Cards */
+.card-section {
+  background-color: white;
+  padding: 15px 20px;
+  margin-bottom: 16px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card-section h2 {
+  margin-top: 0;
+}
+
+/* Form styles */
+.book-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px 20px;
+  align-items: flex-end;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group.inline {
+  max-width: 240px;
+}
+
+label {
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+input,
+select {
+  padding: 7px 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+/* Button group */
+.btn-group {
+  display: flex;
+  gap: 10px;
+}
+
+/* Books grid */
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 10px;
+}
+
+/* Book card */
+.book-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+}
+
+.book-card img {
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.book-title {
+  font-weight: bold;
+  font-size: 1.05rem;
+}
+
+.book-author,
+.book-category {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.delete-btn {
+  align-self: flex-end;
+  padding: 6px 10px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  background-color: #dc3545;
+  color: white;
+  font-size: 0.85rem;
+}
+
+/* Header with nav (admin) */
+.header-with-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
